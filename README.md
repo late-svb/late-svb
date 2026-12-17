@@ -1,6 +1,6 @@
 # 안녕하세요, 이도성입니다
 
-디지털 회로 설계와 **검증(Verification)**을 공부하고 있습니다. Verilog/SystemVerilog로 RTL을 설계하고, FPGA에 구현하고, UVM 기반 테스트벤치로 검증하는 과정을 경험했습니다. 특히 제약 조건 기반 랜덤 검증과 Scoreboard·Coverage로 설계의 정확성을 확인하는 검증 분야에 관심이 있습니다. STM32(NUCLEO-F411RE)로 타이머 인터럽트·FreeRTOS 기반 임베디드 펌웨어를 만들었고, 라즈베리파이 5에서 객체 검출 모델을 직접 학습·배포하는 On-Device AI 프로젝트도 수행했습니다.
+디지털 회로 설계와 <b>검증(Verification)</b>을 공부하고 있습니다. Verilog/SystemVerilog로 RTL을 설계하고, FPGA에 구현하고, UVM 기반 테스트벤치로 검증하는 과정을 경험했습니다. 특히 제약 조건 기반 랜덤 검증과 Scoreboard·Coverage로 설계의 정확성을 확인하는 검증 분야에 관심이 있습니다. STM32(NUCLEO-F411RE)로 타이머 인터럽트·FreeRTOS 기반 임베디드 펌웨어를 만들었고, 라즈베리파이 5에서 객체 검출 모델을 직접 학습·배포하는 On-Device AI 프로젝트도 수행했습니다.
 
 ## Tech Stack
 
