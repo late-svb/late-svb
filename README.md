@@ -20,7 +20,7 @@
 | Project | Description | Key Points |
 | --- | --- | --- |
 | [Basys3_AIR_LOCK](https://github.com/late-svb/Basys3_AIR_LOCK) | OV7670 카메라 비접촉 종이 키패드 도어락, 전 기능 RTL 구현 (7인) | 좌표 판단 담당: 좌표→키 변환, 42프레임(0.7초) 머무르기·재입력 방지 FSM, 100 MHz 타이밍 만족 |
-| [RV32I_MultiCycle_APB_UVM](https://github.com/late-svb/RV32I_MultiCycle_APB_UVM) | RV32I Multi-Cycle CPU + AMBA APB Bus(BRAM) 설계 및 UVM 검증 (4인, 최종 프로젝트) | APB Requester/Completer 담당, 랜덤 100만 회 FAIL 0, Coverage 100%, 누적합 55 RAM 저장 확인 |
+| [RV32I_MultiCycle_APB_UVM](https://github.com/late-svb/RV32I_MultiCycle_APB_UVM) | RV32I Multi-Cycle CPU + AMBA APB Bus(BRAM) 설계 및 UVM 검증 (4인, 최종 프로젝트) | APB Bus 연동 담당: 메모리 주소 배치, CPU–APB Requester 연결 / 팀 결과: UVM 랜덤 100만 회 FAIL 0 |
 | [FIFO_UVM_Verification](https://github.com/late-svb/FIFO_UVM_Verification) | 동기식 FIFO 설계 및 UVM 검증 (개인) | 랜덤 4,000회, Pass 2,016 / Fail 0, Functional Coverage 100% |
 | [Basys3_UART_FIFO_Sensor](https://github.com/late-svb/Basys3_UART_FIFO_Sensor) | UART·FIFO 기반 스톱워치/시계 + SR04·DHT11 센서 통합 (2인) | PC ASCII 명령 제어, FIFO 백프레셔, 나눗셈 제거로 Negative Slack 해결 |
 | [Basys3_Stopwatch_Watch](https://github.com/late-svb/Basys3_Stopwatch_Watch) | Basys3 스톱워치 & 시계 (2인) | 시프트 레지스터 기반 기록 5개 저장/조회, Moore·Mealy 혼합 FSM |
